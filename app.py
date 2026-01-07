@@ -11,8 +11,7 @@ else:
     name = "Anusha"
     dept = "BCA"
     sem = 3
-    m1, m2, m3 = 99, 98, 90
-
+    m1, m2, m3 = 99, 98, 90 
 scores = [m1, m2, m3]
 total = sum(scores)
 avg = total / 3
